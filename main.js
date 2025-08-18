@@ -3,6 +3,9 @@ let buttons=document.querySelectorAll('button');
 let resultElement=document.getElementById("result");
 let playerScoreEl=document.getElementById('user-score');
 let computerScoreEl=document.getElementById("computrt-scroe")
+let clear_Score=document.querySelector(".clear-score");
+
+
 
 
 let playScore=0;
@@ -40,3 +43,9 @@ function playerRound(playerSelection,computerSelection){
        return " you Lose " + computerSelection + " beats " + playerSelection;
     };
 };
+
+clear_Score.addEventListener("click",()=>{
+   resultElement.textContent="You Won";
+    computerScoreEl.textContent=0;
+    playerScoreEl.textContent=0;
+})
